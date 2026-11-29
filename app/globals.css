@@ -288,3 +288,40 @@ ol {
     transition-duration: 0.001ms !important;
   }
 }
+/* --------------------------------------------------------------------------
+   Header: a floating pill
+   -------------------------------------------------------------------------- */
+
+.site-header {
+  position: absolute;
+  inset: 24px 0 auto;
+  z-index: 50;
+}
+
+.header-bar {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  width: min(1064px, calc(100% - 32px));
+  height: 68px;
+  margin-inline: auto;
+  padding: 0 14px 0 26px;
+  border: 2px solid #dadada;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  backdrop-filter: blur(12px);
+}
+
+.nav {
+  display: flex;
+  gap: 32px;
+  margin-left: auto;
+  font-size: 13px;
+  color: #222;
+}
+
+.nav a:hover {
+  color: var(--brand);
+}
+

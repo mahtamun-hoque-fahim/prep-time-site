@@ -1,4 +1,5 @@
 import { Header } from "@/components/Header";
+import { Hero } from "@/components/Hero";
 import { ScrollFx } from "@/components/ScrollFx";
 
 export default function Home() {
@@ -9,7 +10,7 @@ export default function Home() {
       </a>
       <Header />
       <main id="main">
-
+        <Hero />
       </main>
       <ScrollFx />
     </>

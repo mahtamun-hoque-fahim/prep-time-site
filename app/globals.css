@@ -213,3 +213,78 @@ ol {
   flex: none;
 }
 
+/* --------------------------------------------------------------------------
+   Drift: the orbs and glows wander slowly, on the compositor.
+   -------------------------------------------------------------------------- */
+
+[data-drift] {
+  animation:
+    drift-x var(--tx, 10s) ease-in-out var(--ox, 0s) infinite alternate,
+    drift-y var(--ty, 12s) ease-in-out var(--oy, 0s) infinite alternate;
+  will-change: transform, translate;
+}
+
+@keyframes drift-x {
+  from {
+    translate: calc(var(--dx, 10px) * -1) 0;
+  }
+  to {
+    translate: var(--dx, 10px) 0;
+  }
+}
+
+@keyframes drift-y {
+  from {
+    transform: translateY(calc(var(--dy, 10px) * -1));
+  }
+  to {
+    transform: translateY(var(--dy, 10px));
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Reveal on scroll. `fx` is set on <html> before paint when motion is allowed.
+   -------------------------------------------------------------------------- */
+
+.fx [data-reveal] {
+  opacity: 0;
+  filter: blur(14px);
+  translate: 0 28px;
+  transition:
+    opacity 0.9s var(--out),
+    filter 0.9s var(--out),
+    translate 0.9s var(--out);
+  transition-delay: calc(var(--d, 0) * 110ms);
+}
+
+.fx [data-reveal="1"] {
+  --d: 1;
+}
+
+.fx [data-reveal="2"] {
+  --d: 2;
+}
+
+.fx [data-reveal="3"] {
+  --d: 3;
+}
+
+.fx [data-reveal].is-in {
+  opacity: 1;
+  filter: none;
+  translate: 0 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

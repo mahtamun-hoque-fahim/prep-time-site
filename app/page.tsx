@@ -1,3 +1,5 @@
+import { ScrollFx } from "@/components/ScrollFx";
+
 export default function Home() {
   return (
     <>
@@ -7,6 +9,7 @@ export default function Home() {
       <main id="main">
 
       </main>
+      <ScrollFx />
     </>
   );
 }

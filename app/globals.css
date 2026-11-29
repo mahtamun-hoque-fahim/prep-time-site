@@ -901,3 +901,68 @@ ol {
   opacity: 0.5;
 }
 
+/* --------------------------------------------------------------------------
+   Install
+   -------------------------------------------------------------------------- */
+
+.install {
+  padding: 120px 0 104px;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.step-card {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  align-content: start;
+  padding: 22px 22px 24px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #fff;
+}
+
+.step-card:first-child {
+  border-color: transparent;
+  background: var(--brand);
+  color: #fff;
+  box-shadow: 0 14px 30px rgba(0, 82, 255, 0.28);
+}
+
+.step-card:first-child .step-num,
+.step-card:first-child .step-body {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.step-num {
+  grid-row: span 2;
+  padding-top: 4px;
+  font-size: 10px;
+  color: #888;
+}
+
+.step-title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.step-body {
+  grid-column: 2;
+  margin-top: 6px;
+  font-size: 13.5px;
+  line-height: 21px;
+  color: #6d6d6d;
+}
+
+.install-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin-top: 48px;
+}
+

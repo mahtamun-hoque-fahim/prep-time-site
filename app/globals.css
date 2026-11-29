@@ -457,3 +457,39 @@ ol {
   rotate: 6deg;
 }
 
+/* --------------------------------------------------------------------------
+   Gray band
+   -------------------------------------------------------------------------- */
+
+.problem {
+  position: relative;
+  z-index: 3;
+  padding: 104px 0 112px;
+  background: var(--band);
+}
+
+.problem-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 520px) minmax(0, 497px);
+  justify-content: center;
+  gap: 78px;
+}
+
+.problem h2 {
+  font-size: 46px;
+  text-align: right;
+}
+
+.problem h2 em {
+  display: block;
+  font-style: normal;
+  color: var(--brand);
+}
+
+.problem p {
+  padding-top: 10px;
+  font-size: 16px;
+  line-height: 31px;
+  color: var(--muted);
+}
+

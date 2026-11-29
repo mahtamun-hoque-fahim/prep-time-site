@@ -5,6 +5,7 @@ import { Features } from "@/components/Features";
 import { Round } from "@/components/Round";
 import { Discord } from "@/components/Discord";
 import { Install } from "@/components/Install";
+import { Faq } from "@/components/Faq";
 import { ScrollFx } from "@/components/ScrollFx";
 
 export default function Home() {
@@ -21,6 +22,7 @@ export default function Home() {
         <Round />
         <Discord />
         <Install />
+        <Faq />
       </main>
       <ScrollFx />
     </>

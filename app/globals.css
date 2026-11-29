@@ -966,3 +966,75 @@ ol {
   margin-top: 48px;
 }
 
+/* --------------------------------------------------------------------------
+   FAQ
+   -------------------------------------------------------------------------- */
+
+.faq {
+  padding: 110px 0 102px;
+  background: var(--faq);
+  color: #fff;
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: 0.4fr 0.6fr;
+  align-items: start;
+}
+
+.faq-head h2 {
+  font-size: 44px;
+}
+
+.faq-head > p {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #bdbdbd;
+}
+
+.faq-list details {
+  border-top: 2px solid #4a4a4a;
+}
+
+.faq-list details:last-child {
+  border-bottom: 2px solid #4a4a4a;
+}
+
+.faq-list summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 73px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-list summary:hover {
+  color: #d6d6d6;
+}
+
+.faq-list summary svg {
+  flex: none;
+  color: #cfcfcf;
+  transition: transform 0.3s var(--out);
+}
+
+.faq-list details[open] summary svg {
+  transform: rotate(180deg);
+}
+
+.faq-list details > p {
+  max-width: 62ch;
+  padding: 0 32px 22px 0;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #a8a8a8;
+}
+

@@ -1141,3 +1141,197 @@ ol {
   color: var(--brand);
 }
 
+/* --------------------------------------------------------------------------
+   Responsive
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 1100px) {
+  .nav {
+    display: none;
+  }
+
+  .header-cta {
+    margin-left: auto;
+  }
+
+  .header-bar {
+    height: 60px;
+    padding: 0 10px 0 18px;
+  }
+
+  .hero {
+    padding-top: 130px;
+  }
+
+  .hero-grid,
+  .discord-grid,
+  .faq-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 60px;
+  }
+
+  .hero-phones {
+    width: min(520px, 100%);
+    height: 560px;
+    margin: 0 auto;
+  }
+
+  .hero-orb-a,
+  .hero-orb-b {
+    display: none;
+  }
+
+  .problem-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .problem h2 {
+    text-align: left;
+  }
+
+  .problem h2 em {
+    display: inline;
+  }
+
+  .showcase {
+    padding-top: 72px;
+  }
+
+  .showcase-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .showcase-shot {
+    order: 2;
+    width: min(320px, 100%);
+    margin: 0 auto;
+  }
+
+  .showcase-copy {
+    padding-top: 0;
+  }
+
+  .discord-laptop {
+    justify-self: center;
+  }
+
+  .faq-grid {
+    gap: 32px;
+  }
+
+  .cta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-copy {
+    padding-bottom: 0;
+  }
+
+  .cta-phone {
+    width: 260px;
+    margin: 0 auto -200px;
+  }
+
+  .cta {
+    padding-bottom: 0;
+  }
+}
+
+@media (max-width: 860px) {
+  .round-grid,
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .round-grid {
+    gap: 64px;
+  }
+
+  .round-grid li {
+    justify-items: center;
+    text-align: center;
+  }
+
+  .round-grid p {
+    max-width: 360px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: calc(100% - 32px);
+  }
+
+  .header-cta svg {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: clamp(40px, 12vw, 56px);
+  }
+
+  .hero-phones {
+    height: 470px;
+  }
+
+  .hero-phones .phone {
+    width: 210px;
+  }
+
+  .phone-front {
+    left: 0;
+  }
+
+  .phone-back {
+    right: 0;
+  }
+
+  .problem h2,
+  .showcase h2,
+  .section-head h2,
+  .discord h2,
+  .faq-head h2 {
+    font-size: clamp(30px, 8.4vw, 40px);
+    line-height: 1.15;
+  }
+
+  .cta h2 {
+    font-size: clamp(36px, 10vw, 48px);
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .install-actions {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .footer-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 24px 0;
+  }
+
+  .footer-links {
+    justify-content: flex-start;
+  }
+
+  html [data-drift] {
+    animation: none;
+  }
+}
+
+@media (max-width: 400px) {
+  .header-cta-long {
+    display: none;
+  }
+}
+

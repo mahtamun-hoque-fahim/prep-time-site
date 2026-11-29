@@ -374,20 +374,7 @@ ol {
   gap: 48px;
 }
 
-.eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: var(--brand-tint);
-  color: var(--brand);
-  font-size: 13px;
-  font-weight: 500;
-}
-
 .hero h1 {
-  margin-top: 22px;
   font-size: 72px;
   line-height: 1.06;
 }
@@ -409,12 +396,6 @@ ol {
   flex-wrap: wrap;
   gap: 16px;
   margin-top: 32px;
-}
-
-.hero-meta {
-  margin-top: 22px;
-  font-size: 13px;
-  color: var(--muted);
 }
 
 /* Phones: CSS frame around the 720 x 1600 screenshots. */

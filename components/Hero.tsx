@@ -1,7 +1,5 @@
-import { Bell } from "lucide-react";
 import { DownloadButton } from "./DownloadButton";
 import { Phone } from "./Phone";
-import { APK_SIZE, VERSION } from "@/lib/site";
 
 export function Hero() {
   return (
@@ -14,10 +12,6 @@ export function Hero() {
 
       <div className="container hero-grid">
         <div className="hero-copy">
-          <p className="eyebrow" data-reveal>
-            <Bell size={14} strokeWidth={2} aria-hidden="true" />
-            Debate timekeeper
-          </p>
           <h1 data-reveal>
             Keep time.
             <span className="accent">Ring the bell.</span>
@@ -32,9 +26,6 @@ export function Hero() {
               Debating on Discord?
             </a>
           </div>
-          <p className="hero-meta" data-reveal="3">
-            Version {VERSION} · {APK_SIZE} · Android 9 or newer · Free
-          </p>
         </div>
 
         <div className="hero-phones" aria-hidden="true">

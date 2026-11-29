@@ -13,4 +13,5 @@ export const URLS = {
   botRepo: BOT_REPO,
   download: `${APP_REPO}/raw/main/release/${APK}`,
   botSetup: `${BOT_REPO}#setup`,
+  siteRepo: `${OWNER}/prep-time-site`,
 } as const;

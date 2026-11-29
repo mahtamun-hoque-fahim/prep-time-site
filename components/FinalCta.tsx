@@ -38,6 +38,9 @@ export function Footer() {
           <a href={URLS.botRepo} target="_blank" rel="noreferrer">
             Discord bot on GitHub
           </a>
+          <a href={URLS.siteRepo} target="_blank" rel="noreferrer">
+            Site source
+          </a>
         </nav>
       </div>
     </footer>

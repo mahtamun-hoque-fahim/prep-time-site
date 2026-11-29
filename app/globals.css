@@ -1038,3 +1038,106 @@ ol {
   color: #a8a8a8;
 }
 
+/* --------------------------------------------------------------------------
+   Closing call to action and footer
+   -------------------------------------------------------------------------- */
+
+.cta {
+  position: relative;
+  overflow: hidden;
+  padding: 110px 0 0;
+  background: var(--cta-ground);
+}
+
+.cta-art {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.cta-art img {
+  position: absolute;
+  max-width: none;
+}
+
+.cta-glow-a {
+  left: -330px;
+  top: -600px;
+  width: 871px;
+}
+
+.cta-glow-b {
+  left: calc(50% + 385px);
+  bottom: -300px;
+  width: 651px;
+}
+
+.cta-orb {
+  left: calc(50% + 300px);
+  bottom: -150px;
+  width: 250px;
+}
+
+.cta-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  align-items: end;
+  gap: 48px;
+}
+
+.cta-copy {
+  padding-bottom: 130px;
+}
+
+.cta h2 {
+  font-size: 56px;
+}
+
+.cta-copy p {
+  max-width: 440px;
+  margin-top: 14px;
+  font-size: 16px;
+  line-height: 24px;
+  color: #555;
+}
+
+.cta-copy .btn {
+  margin-top: 28px;
+}
+
+/* The phone's lower half runs off the band. */
+.cta-phone {
+  width: 300px;
+  margin-bottom: -260px;
+  rotate: -4deg;
+}
+
+.site-footer {
+  position: relative;
+  z-index: 1;
+  background: #fff;
+  border-top: 1px solid var(--line);
+}
+
+.footer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 85px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  justify-content: flex-end;
+  font-size: 13px;
+  color: #222;
+}
+
+.footer-links a:hover {
+  color: var(--brand);
+}
+

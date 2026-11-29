@@ -618,3 +618,286 @@ ol {
   color: #6d6d6d;
 }
 
+/* --------------------------------------------------------------------------
+   Discord band: dark, laptop with the bot's timer message
+   -------------------------------------------------------------------------- */
+
+.discord {
+  padding: 112px 0;
+  background: var(--dark);
+  color: #fff;
+}
+
+.discord-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 500px) minmax(0, 1fr);
+  align-items: center;
+  gap: 56px;
+}
+
+.discord h2 {
+  font-size: 42px;
+  line-height: 48px;
+}
+
+.discord h2 span {
+  display: block;
+}
+
+.accent-soft {
+  color: #7fa4ff;
+}
+
+.discord-lede {
+  margin-top: 16px;
+  font-size: 15px;
+  line-height: 26px;
+  color: #9a9a9a;
+}
+
+.cmd-list {
+  display: grid;
+  gap: 4px;
+  margin-top: 30px;
+}
+
+.cmd-list li {
+  display: grid;
+  gap: 4px;
+  padding: 14px 0;
+  border-top: 1px solid #262626;
+}
+
+.cmd-list code {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 13.5px;
+  color: #fff;
+}
+
+.cmd-list span {
+  font-size: 14px;
+  line-height: 22px;
+  color: #9a9a9a;
+}
+
+.discord-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 22px;
+  margin-top: 28px;
+  font-size: 13px;
+  color: #8a8a8a;
+}
+
+/* The owner's blank laptop with a live screen, sized in cqw. */
+.laptop-shot {
+  position: relative;
+  container-type: inline-size;
+}
+
+.laptop-shot > img {
+  width: 100%;
+  max-width: none;
+  height: auto;
+}
+
+/* The screen in laptop-blank.png: (113, 13) to (929, 538) of 1049 x 609. */
+.laptop-ui {
+  position: absolute;
+  left: 10.77%;
+  top: 2.13%;
+  width: 77.79%;
+  height: 86.21%;
+  overflow: hidden;
+  border-radius: 1.1cqw;
+  background: #000;
+}
+
+.discord-laptop {
+  width: 100%;
+  max-width: 720px;
+  justify-self: end;
+}
+
+/* Bot mock: a dark chat window. */
+.bm {
+  display: grid;
+  grid-template-columns: 17cqw 1fr;
+  height: 100%;
+  background: #313338;
+  color: #dbdee1;
+  font-size: 1.25cqw;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+.bm-side {
+  padding: 1.6cqw 1.2cqw;
+  background: #2b2d31;
+}
+
+.bm-server {
+  padding-bottom: 1.2cqw;
+  border-bottom: 1px solid #1f2023;
+  font-weight: 600;
+  color: #f2f3f5;
+}
+
+.bm-group {
+  margin-top: 1.6cqw;
+  font-size: 0.95cqw;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #949ba4;
+}
+
+.bm-chan {
+  margin-top: 0.5cqw;
+  padding: 0.35cqw 0.7cqw;
+  border-radius: 0.5cqw;
+  color: #949ba4;
+}
+
+.bm-chan.is-on {
+  background: #404249;
+  color: #fff;
+}
+
+.bm-user {
+  display: flex;
+  align-items: center;
+  gap: 0.7cqw;
+  margin: 0.5cqw 0 0 1.6cqw;
+  font-size: 1.1cqw;
+  color: #b5bac1;
+}
+
+.bm-user i {
+  width: 1.6cqw;
+  height: 1.6cqw;
+  border-radius: 50%;
+  background: #6d6f78;
+}
+
+.bm-user i.is-bot {
+  background: var(--brand);
+  box-shadow: 0 0 0 0.25cqw #23a55a;
+}
+
+.bm-main {
+  min-width: 0;
+}
+
+.bm-top {
+  padding: 1.3cqw 2cqw;
+  border-bottom: 1px solid #26282c;
+  font-weight: 600;
+  color: #f2f3f5;
+}
+
+.bm-msg {
+  display: flex;
+  gap: 1.4cqw;
+  padding: 2cqw;
+}
+
+.bm-avatar {
+  flex: none;
+  width: 3.6cqw;
+  height: 3.6cqw;
+  border-radius: 50%;
+  background: var(--brand) url("/icon.svg") center / 100%;
+}
+
+.bm-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.bm-name {
+  font-weight: 600;
+  color: #fff;
+}
+
+.bm-name b {
+  margin-left: 0.5cqw;
+  padding: 0.1cqw 0.4cqw;
+  border-radius: 0.3cqw;
+  background: #5865f2;
+  font-size: 0.85cqw;
+}
+
+.bm-embed {
+  margin-top: 0.6cqw;
+  padding: 1.2cqw 1.6cqw;
+  border-left: 0.35cqw solid var(--brand);
+  border-radius: 0.4cqw;
+  background: #2b2d31;
+}
+
+.bm-title {
+  margin-bottom: 0.6cqw;
+  font-weight: 600;
+  color: #fff;
+}
+
+.bm-embed strong {
+  color: #fff;
+}
+
+.bm-embed ul {
+  margin-top: 1cqw;
+}
+
+.bm-embed li {
+  display: flex;
+  color: #b5bac1;
+}
+
+.bm-embed li span {
+  width: 1.8cqw;
+}
+
+.bm-embed li.is-on {
+  color: #fff;
+}
+
+.bm-foot {
+  margin-top: 1cqw;
+  font-size: 1cqw;
+  color: #949ba4;
+}
+
+.bm-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6cqw;
+  margin-top: 0.8cqw;
+}
+
+.bm-row span {
+  padding: 0.5cqw 1.2cqw;
+  border-radius: 0.4cqw;
+  background: #4e5058;
+  font-size: 1.1cqw;
+  font-weight: 500;
+  color: #fff;
+}
+
+.bm-row .g {
+  background: #248046;
+}
+
+.bm-row .b {
+  background: #5865f2;
+}
+
+.bm-row .r {
+  background: #da373c;
+}
+
+.bm-row .off {
+  opacity: 0.5;
+}
+

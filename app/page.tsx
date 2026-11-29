@@ -3,6 +3,7 @@ import { Hero } from "@/components/Hero";
 import { Problem } from "@/components/Problem";
 import { Features } from "@/components/Features";
 import { Round } from "@/components/Round";
+import { Discord } from "@/components/Discord";
 import { ScrollFx } from "@/components/ScrollFx";
 
 export default function Home() {
@@ -17,6 +18,7 @@ export default function Home() {
         <Problem />
         <Features />
         <Round />
+        <Discord />
       </main>
       <ScrollFx />
     </>

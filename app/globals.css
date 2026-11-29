@@ -557,3 +557,64 @@ ol {
   margin-top: 2px;
 }
 
+/* --------------------------------------------------------------------------
+   A round: three phones
+   -------------------------------------------------------------------------- */
+
+.round {
+  padding: 120px 0;
+}
+
+.section-head {
+  margin-bottom: 56px;
+  text-align: center;
+}
+
+.section-head h2 {
+  font-size: 42px;
+}
+
+.section-head p {
+  margin-top: 14px;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.round-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 48px;
+}
+
+.round-grid li {
+  display: grid;
+  justify-items: start;
+}
+
+.round-grid .phone {
+  width: min(260px, 100%);
+  justify-self: center;
+  margin-bottom: 34px;
+  box-shadow:
+    inset 0 0 0 1.5px #3a3a3e,
+    0 20px 40px rgba(17, 24, 56, 0.16);
+}
+
+.round-num {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--brand);
+}
+
+.round-grid h3 {
+  margin-top: 6px;
+  font-size: 20px;
+}
+
+.round-grid p {
+  margin-top: 8px;
+  font-size: 14.5px;
+  line-height: 23px;
+  color: #6d6d6d;
+}
+

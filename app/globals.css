@@ -493,3 +493,67 @@ ol {
   color: var(--muted);
 }
 
+/* --------------------------------------------------------------------------
+   Blue features band
+   -------------------------------------------------------------------------- */
+
+.showcase {
+  position: relative;
+  z-index: 2;
+  padding: 0 0 96px;
+  background: var(--brand);
+  color: #fff;
+}
+
+.showcase-grid {
+  display: grid;
+  grid-template-columns: 360px minmax(0, 520px);
+  justify-content: center;
+  gap: 96px;
+}
+
+.showcase-shot {
+  margin-top: -70px;
+}
+
+.showcase-shot .phone {
+  box-shadow:
+    inset 0 0 0 1.5px #3a3a3e,
+    0 40px 80px rgba(0, 0, 0, 0.3);
+}
+
+.showcase-copy {
+  padding-top: 96px;
+}
+
+.showcase h2 {
+  font-size: 46px;
+}
+
+.showcase-copy > p {
+  margin-top: 18px;
+  font-size: 17px;
+  line-height: 27px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.bullets {
+  display: grid;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.bullets li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 15px;
+  line-height: 22px;
+  color: rgba(255, 255, 255, 0.94);
+}
+
+.bullets svg {
+  flex: none;
+  margin-top: 2px;
+}
+

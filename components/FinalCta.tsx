@@ -41,6 +41,8 @@ export function Footer() {
           <a href={URLS.siteRepo} target="_blank" rel="noreferrer">
             Site source
           </a>
+          <a href="/terms/">Terms</a>
+          <a href="/privacy/">Privacy</a>
         </nav>
       </div>
     </footer>

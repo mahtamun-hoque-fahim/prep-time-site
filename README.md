@@ -1,5 +1,8 @@
 # Prep Time site
 
+![License](https://img.shields.io/github/license/mahtamun-hoque-fahim/prep-time-site?style=flat-square&color=0052FF)
+![Stars](https://img.shields.io/github/stars/mahtamun-hoque-fahim/prep-time-site?style=flat-square)
+
 The landing page for Prep Time: the [Android app](https://github.com/mahtamun-hoque-fahim/prep-time) and the [Discord bot](https://github.com/mahtamun-hoque-fahim/prep-time-bot).
 
 Next.js 16 (App Router, `output: "export"`), React 19, hand-written CSS, Google Sans, `lucide-react`. No server: `npm run build` writes static files to `out/`, which any static host can serve.

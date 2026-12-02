@@ -32,7 +32,7 @@ export function BotMock() {
             <div className="bm-embed">
               <p className="bm-title">BP Debate</p>
               <p>
-                Speaker 2: <strong>00:04:18</strong>
+                Speaker 2: <strong>00:04:18</strong> · time up <span className="bm-time">in 4 minutes</span>
               </p>
               <ul>
                 {speakers.map((s) => (

@@ -827,6 +827,13 @@ ol {
   color: #fff;
 }
 
+/* Discord's live <t:…:R> timestamp: shaded pill */
+.bm-time {
+  padding: 0 0.3cqw;
+  border-radius: 0.3cqw;
+  background: rgb(255 255 255 / 0.06);
+}
+
 .bm-embed ul {
   margin-top: 1cqw;
 }
